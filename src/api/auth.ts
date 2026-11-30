@@ -1,0 +1,19 @@
+// 매개변수로 email 과 password 를 전달받도록 함
+import supabase from "@/lib/supabase.ts";
+
+export async function signUp({
+  email,
+  password,
+}: {
+  email: string;
+  password: string;
+}) {
+  // const response = await supabase.auth.signUp({
+  const { data, error } = await supabase.auth.signUp({
+    email,
+    password,
+  });
+
+  if (error) throw Error;
+  return data; // 회원가입이기에 data를 더 작업해줄 필요없이 반환만 해주면 끝.
+}
