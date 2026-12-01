@@ -2,7 +2,7 @@ import { Input } from "@/components/ui/input.tsx";
 import { Button } from "@/components/ui/button.tsx";
 import { Link } from "react-router";
 import { useState } from "react";
-import { useSignUp } from "@/mutations/use-sign-up.ts";
+import { useSignUp } from "@/hooks/mutations/use-sign-up.ts";
 
 export default function SignUpPage() {
   // 입력받은 이메일, 패스워드를 state에 보관하도록
